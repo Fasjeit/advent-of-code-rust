@@ -29,6 +29,12 @@ pub fn read_file_input(folder: &str, day: Day, name: &str) -> String {
     f.expect("could not open input file")
 }
 
+/// Returns the path of the solution binary for a given day.
+#[must_use]
+pub fn get_path_for_bin(day: Day) -> String {
+    format!("./src/bin/{day}.rs")
+}
+
 /// Creates the constant `DAY` and sets up the input and runner for each part.
 ///
 /// The optional, second parameter (1 or 2) allows you to only run a single part of the solution.
