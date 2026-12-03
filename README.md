@@ -283,6 +283,9 @@ A curated list of popular crates can be found on [blessed.rs](https://blessed.rs
 
 Do you have aoc-specific crate recommendations? [Share them!](https://github.com/fspoettel/advent-of-code-rust/edit/main/README.md)
 
+## Useful fonts
+- [Kreative Square](https://www.kreativekorp.com/software/fonts/ksquare/): fullwidth scalable monospace font, useful for map displays.
+
 ## Footnotes
 
 [^1]: The session cookie might expire after a while (~1 month) which causes the downloads to fail. To fix this issue, refresh the `.adventofcode.session` file.
